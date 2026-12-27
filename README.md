@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/AbhisekBiswal333/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/AbhisekBiswal333/leetcode/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/AbhisekBiswal333/leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0389-find-the-difference](https://github.com/AbhisekBiswal333/leetcode/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/AbhisekBiswal333/leetcode/tree/master/0414-third-maximum-number) |
 | [0561-array-partition](https://github.com/AbhisekBiswal333/leetcode/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/AbhisekBiswal333/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/AbhisekBiswal333/leetcode/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/AbhisekBiswal333/leetcode/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/AbhisekBiswal333/leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/AbhisekBiswal333/leetcode/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/AbhisekBiswal333/leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/AbhisekBiswal333/leetcode/tree/master/0415-add-strings) |
 | [0459-repeated-substring-pattern](https://github.com/AbhisekBiswal333/leetcode/tree/master/0459-repeated-substring-pattern) |
@@ -136,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/AbhisekBiswal333/leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/AbhisekBiswal333/leetcode/tree/master/0137-single-number-ii) |
+| [0389-find-the-difference](https://github.com/AbhisekBiswal333/leetcode/tree/master/0389-find-the-difference) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/AbhisekBiswal333/leetcode/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2351-first-letter-to-appear-twice](https://github.com/AbhisekBiswal333/leetcode/tree/master/2351-first-letter-to-appear-twice) |
 ## Prefix Sum
@@ -203,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/AbhisekBiswal333/leetcode/tree/master/0290-word-pattern) |
 | [0349-intersection-of-two-arrays](https://github.com/AbhisekBiswal333/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/AbhisekBiswal333/leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/AbhisekBiswal333/leetcode/tree/master/0389-find-the-difference) |
 | [0904-fruit-into-baskets](https://github.com/AbhisekBiswal333/leetcode/tree/master/0904-fruit-into-baskets) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/AbhisekBiswal333/leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/AbhisekBiswal333/leetcode/tree/master/1684-count-the-number-of-consistent-strings) |
