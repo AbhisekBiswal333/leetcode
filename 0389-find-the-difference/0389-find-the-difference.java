@@ -1,17 +1,12 @@
 class Solution {
     public char findTheDifference(String s, String t) {
-      char count[]=new char[26];
-      for(char ch:t.toCharArray()){
-        count[ch-'a']++;
-      }
+      int xor=0;
       for(char ch:s.toCharArray()){
-        count[ch-'a']--;
+        xor ^= ch;
       }
-      for(int i=0;i<count.length;i++){
-        if(count[i]==1){
-            return (char)(i+'a');
-        }
+      for(char ch:t.toCharArray()){
+        xor ^=ch;
       }
-      return ' ';
+      return (char)xor;
     }
 }
