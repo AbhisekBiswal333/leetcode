@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/AbhisekBiswal333/leetcode/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/AbhisekBiswal333/leetcode/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/AbhisekBiswal333/leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0392-is-subsequence](https://github.com/AbhisekBiswal333/leetcode/tree/master/0392-is-subsequence) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/AbhisekBiswal333/leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0876-middle-of-the-linked-list](https://github.com/AbhisekBiswal333/leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/AbhisekBiswal333/leetcode/tree/master/0905-sort-array-by-parity) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/AbhisekBiswal333/leetcode/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/AbhisekBiswal333/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/AbhisekBiswal333/leetcode/tree/master/0389-find-the-difference) |
+| [0392-is-subsequence](https://github.com/AbhisekBiswal333/leetcode/tree/master/0392-is-subsequence) |
 | [0412-fizz-buzz](https://github.com/AbhisekBiswal333/leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/AbhisekBiswal333/leetcode/tree/master/0415-add-strings) |
 | [0459-repeated-substring-pattern](https://github.com/AbhisekBiswal333/leetcode/tree/master/0459-repeated-substring-pattern) |
@@ -296,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/AbhisekBiswal333/leetcode/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/AbhisekBiswal333/leetcode/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AbhisekBiswal333/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0392-is-subsequence](https://github.com/AbhisekBiswal333/leetcode/tree/master/0392-is-subsequence) |
 | [1668-maximum-repeating-substring](https://github.com/AbhisekBiswal333/leetcode/tree/master/1668-maximum-repeating-substring) |
 ## Memoization
 |  |
