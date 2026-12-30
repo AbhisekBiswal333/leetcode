@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/AbhisekBiswal333/leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/AbhisekBiswal333/leetcode/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/AbhisekBiswal333/leetcode/tree/master/0066-plus-one) |
+| [0073-set-matrix-zeroes](https://github.com/AbhisekBiswal333/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/AbhisekBiswal333/leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/AbhisekBiswal333/leetcode/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/AbhisekBiswal333/leetcode/tree/master/0118-pascals-triangle) |
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/AbhisekBiswal333/leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/AbhisekBiswal333/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/AbhisekBiswal333/leetcode/tree/master/0049-group-anagrams) |
+| [0073-set-matrix-zeroes](https://github.com/AbhisekBiswal333/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0141-linked-list-cycle](https://github.com/AbhisekBiswal333/leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/AbhisekBiswal333/leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/AbhisekBiswal333/leetcode/tree/master/0160-intersection-of-two-linked-lists) |
@@ -387,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/AbhisekBiswal333/leetcode/tree/master/0048-rotate-image) |
+| [0073-set-matrix-zeroes](https://github.com/AbhisekBiswal333/leetcode/tree/master/0073-set-matrix-zeroes) |
 ## Design
 |  |
 | ------- |
