@@ -171,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/AbhisekBiswal333/leetcode/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/AbhisekBiswal333/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/AbhisekBiswal333/leetcode/tree/master/0202-happy-number) |
+| [0258-add-digits](https://github.com/AbhisekBiswal333/leetcode/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/AbhisekBiswal333/leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/AbhisekBiswal333/leetcode/tree/master/0415-add-strings) |
 | [0628-maximum-product-of-three-numbers](https://github.com/AbhisekBiswal333/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -253,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/AbhisekBiswal333/leetcode/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/AbhisekBiswal333/leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/AbhisekBiswal333/leetcode/tree/master/0415-add-strings) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/AbhisekBiswal333/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -432,4 +434,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0181-employees-earning-more-than-their-managers](https://github.com/AbhisekBiswal333/leetcode/tree/master/0181-employees-earning-more-than-their-managers) |
 | [0182-duplicate-emails](https://github.com/AbhisekBiswal333/leetcode/tree/master/0182-duplicate-emails) |
 | [0183-customers-who-never-order](https://github.com/AbhisekBiswal333/leetcode/tree/master/0183-customers-who-never-order) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/AbhisekBiswal333/leetcode/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
